@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THPT Bùi Thị Xuân Gia Lai | Poster, Hoạt động & Liên hệ</title>
+  <meta name="description" content="Trang thông tin Trường THPT Bùi Thị Xuân Gia Lai: tổng hợp poster sự kiện, các hoạt động nổi bật từ Fanpage Đoàn - Hội và thông tin liên hệ chính thức.">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+
+  <!-- Phông chữ tiếng Việt hiện đại (khi không có mạng vẫn tự động dùng phông hệ thống đẹp mắt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. BIẾN MÀU SẮC NHẬN DIỆN TRƯỜNG THPT BÙI THỊ XUÂN GIA LAI & ĐOÀN THANH NIÊN
+       - Bạn có thể chỉnh bảng màu toàn trang chỉ bằng cách sửa các biến bên dưới.
+       ========================================================================== */
+    :root {
+      --blue-deep: #092C6C;       /* Xanh navy đậm nền hero & footer */
+      --blue-main: #0E4BB8;       /* Xanh màu áo Đoàn chủ đạo */
+      --blue-bright: #1D6AE5;     /* Xanh nhấn cho nút bấm & hiệu ứng */
+      --blue-soft: #EAF2FF;       /* Xanh rất nhạt cho nhãn & nền phụ */
+      --red-accent: #D62828;      /* Đỏ cờ Tổ quốc & viền chữ logo trường */
+      --gold-accent: #F4B400;     /* Vàng ngôi sao & họa tiết trống đồng */
+      --bg-page: #F6F9FC;         /* Nền sáng sạch sẽ */
+      --bg-card: #FFFFFF;         /* Nền thẻ nội dung */
+      --text-dark: #0F1E36;       /* Chữ chính đậm rõ nét */
+      --text-muted: #4C5D77;      /* Chữ phụ dễ đọc */
+      --border-light: #DDE6F2;    /* Đường viền mảnh tinh tế */
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 16px rgba(9, 44, 108, 0.06);
+      --shadow-md: 0 12px 32px rgba(9, 44, 108, 0.11);
+      --shadow-lg: 0 20px 50px rgba(9, 44, 108, 0.18);
+      --max-w: 1180px;
+    }
+
+    /* ==========================================================================
+       2. THIẾT LẬP CƠ BẢN & CUỘN MƯỢT THUẦN CSS
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-dark);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Nút bấm tái sử dụng */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+      cursor: pointer;
+      border: 2px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--gold-accent);
+      color: var(--blue-deep);
+      box-shadow: 0 8px 20px rgba(244, 180, 0, 0.32);
+    }
+
+    .btn-primary:hover {
+      background: #FFCA28;
+      box-shadow: 0 12px 26px rgba(244, 180, 0, 0.42);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.42);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: #FFFFFF;
+    }
+
+    .btn-blue {
+      background: var(--blue-main);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(14, 75, 184, 0.22);
+    }
+
+    .btn-blue:hover {
+      background: var(--blue-deep);
+      box-shadow: 0 12px 26px rgba(9, 44, 108, 0.28);
+    }
+
+    .btn-outline-blue {
+      background: #FFFFFF;
+      color: var(--blue-main);
+      border-color: var(--blue-main);
+    }
+
+    .btn-outline-blue:hover {
+      background: var(--blue-soft);
+    }
+
+    /* Tiêu đề từng khu vực (Section Header) */
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue-main);
+      background: var(--blue-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-kicker::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red-accent);
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 800;
+      color: var(--blue-deep);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      max-width: 620px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-top: 8px;
+    }
+
+    /* ==========================================================================
+       3. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (STICKY HEADER + MENU MOBILE THUẦN CSS)
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 2px 14px rgba(9, 44, 108, 0.05);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 20px;
+      position: relative;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--blue-main);
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--blue-deep);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--red-accent);
+      margin-top: 2px;
+    }
+
+    /* Checkbox ẩn điều khiển menu điện thoại mà không cần JavaScript */
+    .nav-toggle {
+      display: none;
+    }
+
+    .nav-toggle-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-light);
+      background: #FFFFFF;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .nav-toggle-btn span {
+      width: 20px;
+      height: 2.4px;
+      background: var(--blue-deep);
+      border-radius: 4px;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      background: var(--blue-soft);
+      color: var(--blue-main);
+    }
+
+    .nav-cta {
+      margin-left: 8px;
+      padding: 9px 18px;
+      font-size: 0.88rem;
+    }
+
+    /* ==========================================================================
+       4. HERO BANNER ĐẦU TRANG
+       ========================================================================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(29, 106, 229, 0.45), transparent 46%),
+        radial-gradient(circle at 12% 90%, rgba(214, 40, 40, 0.26), transparent 42%),
+        linear-gradient(135deg, #072255 0%, #0E4BB8 56%, #145BD1 100%);
+      color: #FFFFFF;
+      padding: 68px 0 78px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 26px 26px;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+
+    .hero-badge-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gold-accent);
+      box-shadow: 0 0 0 4px rgba(244, 180, 0, 0.25);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.1vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 .accent-gold {
+      color: var(--gold-accent);
+      display: block;
+      margin-top: 4px;
+      font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+      font-weight: 700;
+    }
+
+    .hero-lead {
+      font-size: 1.03rem;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-cover-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0A256C;
+      aspect-ratio: 16 / 9;
+    }
+
+    .hero-cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-card-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 6px 4px;
+    }
+
+    .hero-card-profile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-card-profile img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-accent);
+      background: #FFFFFF;
+    }
+
+    .hero-card-profile strong {
+      display: block;
+      font-size: 0.92rem;
+      color: #FFFFFF;
+    }
+
+    .hero-card-profile span {
+      display: block;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .hero-pill-live {
+      background: rgba(244, 180, 0, 0.18);
+      border: 1px solid rgba(244, 180, 0, 0.55);
+      color: #FFE082;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ==========================================================================
+       5. GIỚI THIỆU NGẮN & SỐ LIỆU NỔI BẬT
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.98rem;
+    }
+
+    .about-highlights {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin: 22px 0 28px;
+    }
+
+    .about-highlights li {
+      position: relative;
+      padding-left: 32px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    .about-highlights li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      font-weight: 800;
+      font-size: 0.78rem;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 38px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--blue-main);
+    }
+
+    .stat-card:nth-child(2) { border-top-color: var(--red-accent); }
+    .stat-card:nth-child(3) { border-top-color: var(--gold-accent); }
+    .stat-card:nth-child(4) { border-top-color: var(--blue-bright); }
+
+    .stat-num {
+      display: block;
+      font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+      font-weight: 800;
+      color: var(--blue-deep);
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    .about-photo-frame {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 6px solid #FFFFFF;
+      background: var(--blue-deep);
+    }
+
+    .about-photo-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .about-photo-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(9, 44, 108, 0.88);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      border-left: 4px solid var(--gold-accent);
+    }
+
+    /* ==========================================================================
+       6. KHU VỰC POSTER NỔI BẬT + PHÓNG TO TOÀN MÀN HÌNH THUẦN CSS (:target)
+       ========================================================================== */
+    .poster-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--blue-main);
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      padding: 8px 16px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+    }
+
+    /* Bố cục cân đối theo tỉ lệ thật của từng poster (ngang / dọc) để không bị cắt chữ */
+    .poster-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .poster-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #B4CEF5;
+    }
+
+    .poster-card--wide {
+      grid-column: span 7;
+    }
+
+    .poster-card--tall {
+      grid-column: span 5;
+    }
+
+    .poster-card--half {
+      grid-column: span 6;
+    }
+
+    .poster-thumb {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      background: linear-gradient(145deg, #E8F0FC, #F5F8FD);
+    }
+
+    .poster-card--wide .poster-thumb {
+      aspect-ratio: 16 / 9;
+    }
+
+    .poster-card--tall .poster-thumb {
+      aspect-ratio: 4 / 3.45;
+      padding: 12px;
+    }
+
+    .poster-card--half .poster-thumb {
+      aspect-ratio: 16 / 10;
+    }
+
+    .poster-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    /* Poster dọc giữ nguyên toàn khung để đọc trọn vẹn chữ trên poster */
+    .poster-card--tall .poster-thumb img {
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    .poster-card:hover .poster-thumb img {
+      transform: scale(1.03);
+    }
+
+    .poster-zoom-pill {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(9, 44, 108, 0.86);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .poster-tag {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      background: #FDECEC;
+      color: var(--red-accent);
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .poster-tag--blue {
+      background: var(--blue-soft);
+      color: var(--blue-main);
+    }
+
+    .poster-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .poster-date {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--blue-main);
+      margin-bottom: 6px;
+    }
+
+    .poster-body h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--blue-deep);
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .poster-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .poster-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .link-zoom {
+      color: var(--blue-main);
+    }
+
+    .link-zoom:hover {
+      text-decoration: underline;
+    }
+
+    .link-fb {
+      color: var(--text-muted);
+    }
+
+    .link-fb:hover {
+      color: var(--red-accent);
+    }
+
+    /* Hộp phóng to Poster toàn màn hình bằng CSS thuần :target (0% JavaScript) */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(6, 20, 48, 0.88);
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .lightbox:target {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-backdrop {
+      position: absolute;
+      inset: 0;
+    }
+
+    .lightbox-dialog {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 920px;
+      max-height: 92vh;
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 3;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(9, 44, 108, 0.9);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      font-weight: 800;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .lightbox-close:hover {
+      background: var(--red-accent);
+      transform: scale(1.06);
+    }
+
+    .lightbox-media {
+      background: #0D1B35;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      overflow: auto;
+    }
+
+    .lightbox-media img {
+      max-height: 68vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    .lightbox-info {
+      padding: 18px 24px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .lightbox-info h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--blue-deep);
+    }
+
+    .lightbox-info p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* ==========================================================================
+       7. KHU VỰC HOẠT ĐỘNG CỦA TRƯỜNG + BỘ LỌC CHỦ ĐỀ THUẦN CSS (KHÔNG JS)
+       ========================================================================== */
+    .filter-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .filter-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background: #FFFFFF;
+      color: var(--text-muted);
+      border: 1.5px solid var(--border-light);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      user-select: none;
+    }
+
+    .filter-tab:hover {
+      border-color: var(--blue-main);
+      color: var(--blue-main);
+    }
+
+    /* Trạng thái nút lọc đang chọn (thuần CSS) */
+    #cat-all:checked ~ .filter-bar label[for="cat-all"],
+    #cat-sukien:checked ~ .filter-bar label[for="cat-sukien"],
+    #cat-doanhoi:checked ~ .filter-bar label[for="cat-doanhoi"],
+    #cat-vinhdanh:checked ~ .filter-bar label[for="cat-vinhdanh"] {
+      background: var(--blue-main);
+      color: #FFFFFF;
+      border-color: var(--blue-main);
+      box-shadow: 0 6px 16px rgba(14, 75, 184, 0.24);
+    }
+
+    /* Lọc hiển thị thẻ hoạt động theo radio được chọn (thuần CSS) */
+    #cat-sukien:checked ~ .activity-grid .activity-card:not([data-category="sukien"]),
+    #cat-doanhoi:checked ~ .activity-grid .activity-card:not([data-category="doanhoi"]),
+    #cat-vinhdanh:checked ~ .activity-grid .activity-card:not([data-category="vinhdanh"]) {
+      display: none;
+    }
+
+    .activity-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .activity-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .activity-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #E8F0FC;
+    }
+
+    .activity-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.35s ease;
+    }
+
+    .activity-card:hover .activity-media img {
+      transform: scale(1.04);
+    }
+
+    .activity-media--contain {
+      background: linear-gradient(145deg, #E8F0FC, #F5F8FD);
+      padding: 8px;
+    }
+
+    .activity-media--contain img {
+      object-fit: contain;
+      object-position: center;
+      border-radius: 8px;
+    }
+
+    .activity-badge {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: var(--blue-main);
+      background: var(--blue-soft);
+      margin-bottom: 8px;
+    }
+
+    .activity-badge--red { background: #FDECEC; color: var(--red-accent); }
+    .activity-badge--gold { background: #FFF6DC; color: #A66E00; }
+
+    .activity-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .activity-date {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .activity-body h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--blue-deep);
+      line-height: 1.38;
+      margin-bottom: 10px;
+    }
+
+    .activity-body p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    /* Phần đọc thêm chi tiết ngay trên thẻ bằng thẻ HTML chuẩn <details> */
+    .activity-more {
+      margin-top: auto;
+      margin-bottom: 14px;
+      background: var(--bg-page);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      font-size: 0.85rem;
+      color: var(--text-dark);
+      border: 1px solid var(--border-light);
+    }
+
+    .activity-more summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--blue-main);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .activity-more summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .activity-more summary::after {
+      content: "+";
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    .activity-more[open] summary::after {
+      content: "−";
+    }
+
+    .activity-more p {
+      margin: 8px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .activity-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      font-size: 0.86rem;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .activity-link:hover {
+      background: var(--blue-main);
+      color: #FFFFFF;
+    }
+
+    .activities-cta {
+      margin-top: 38px;
+      text-align: center;
+    }
+
+    /* ==========================================================================
+       8. KHU VỰC THÔNG TIN LIÊN HỆ & BẢN ĐỒ GOOGLE MAPS
+       ========================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-school-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-light);
+      margin-bottom: 22px;
+    }
+
+    .contact-school-head img {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid var(--blue-main);
+    }
+
+    .contact-school-head h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--blue-deep);
+    }
+
+    .contact-school-head p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      word-break: break-word;
+    }
+
+    .contact-item a:hover {
+      color: var(--blue-main);
+      text-decoration: underline;
+    }
+
+    .contact-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .map-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      min-height: 420px;
+    }
+
+    .map-frame {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      border: 0;
+      display: block;
+      background: #E8F0FC;
+    }
+
+    .map-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 20px;
+      background: #F9FBFE;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .map-footer a {
+      color: var(--blue-main);
+      font-weight: 700;
+    }
+
+    .map-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       9. CHÂN TRANG (FOOTER) & NÚT LÊN ĐẦU TRANG
+       ========================================================================== */
+    .site-footer {
+      background: var(--blue-deep);
+      color: rgba(255, 255, 255, 0.85);
+      padding: 46px 0 28px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-accent);
+      background: #FFFFFF;
+    }
+
+    .footer-brand strong {
+      display: block;
+      color: #FFFFFF;
+      font-size: 1rem;
+    }
+
+    .footer-brand span {
+      display: block;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-accent);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 20px;
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--blue-main);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      font-weight: 800;
+      box-shadow: 0 8px 22px rgba(9, 44, 108, 0.32);
+      border: 2px solid #FFFFFF;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .back-to-top:hover {
+      background: var(--red-accent);
+      transform: translateY(-3px);
+    }
+
+    /* ==========================================================================
+       10. TƯƠNG THÍCH MÁY TÍNH BẢNG & ĐIỆN THOẠI (RESPONSIVE)
+       ========================================================================== */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .poster-card--wide,
+      .poster-card--tall,
+      .poster-card--half {
+        grid-column: span 12;
+      }
+
+      .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .section {
+        padding: 56px 0;
+      }
+
+      .nav-toggle-btn {
+        display: inline-flex;
+      }
+
+      .nav-menu {
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--border-light);
+        box-shadow: var(--shadow-md);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 20px 22px;
+        gap: 6px;
+        display: none;
+      }
+
+      .nav-toggle:checked ~ nav .nav-menu {
+        display: flex;
+      }
+
+      .nav-toggle:checked + .nav-toggle-btn span:nth-child(1) {
+        transform: translateY(7.4px) rotate(45deg);
+      }
+
+      .nav-toggle:checked + .nav-toggle-btn span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .nav-toggle:checked + .nav-toggle-btn span:nth-child(3) {
+        transform: translateY(-7.4px) rotate(-45deg);
+      }
+
+      .nav-cta {
+        margin-left: 0;
+        margin-top: 8px;
+      }
+
+      .activity-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-card {
+        padding: 24px;
+      }
+
+      .btn {
+        white-space: normal;
+        text-align: center;
+        max-width: 100%;
+      }
+
+      .hero-grid > *,
+      .about-grid > *,
+      .contact-grid > * {
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       PHẦN 1: THANH ĐIỀU HƯỚNG CỐ ĐỊNH TRÊN CÙNG
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#trang-chu" class="brand">
+        <img src="images/logo.jpg" alt="Logo Trường THPT Bùi Thị Xuân Gia Lai" class="brand-logo">
+        <div class="brand-text">
+          <strong>THPT BÙI THỊ XUÂN</strong>
+          <span>Gia Lai · Đoàn – Hội</span>
+        </div>
+      </a>
+
+      <!-- Nút bật/tắt menu trên điện thoại (100% HTML/CSS) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở menu điều hướng">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-menu">
+          <li><a href="#trang-chu" class="nav-link">Trang chủ</a></li>
+          <li><a href="#gioi-thieu" class="nav-link">Giới thiệu</a></li>
+          <li><a href="#poster" class="nav-link">Poster</a></li>
+          <li><a href="#hoat-dong" class="nav-link">Hoạt động</a></li>
+          <li><a href="#lien-he" class="nav-link">Liên hệ</a></li>
+          <li>
+            <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue nav-cta">
+              Fanpage ↗
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         PHẦN 2: HERO BANNER ĐẦU TRANG
+         ====================================================================== -->
+    <section id="trang-chu" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            TRƯỜNG THPT BÙI THỊ XUÂN · GIA LAI
+          </div>
+          <h1>
+            Trường THPT Bùi Thị Xuân Gia Lai
+            <span class="accent-gold">Tự hào Màu áo Đoàn Thanh niên</span>
+          </h1>
+          <p class="hero-lead">
+            Không gian tổng hợp poster sự kiện, các hoạt động phong trào nổi bật và thông tin liên hệ chính thức của tổ chức Đoàn – Hội Trường THPT Bùi Thị Xuân Gia Lai.
+          </p>
+          <div class="hero-actions">
+            <a href="#poster" class="btn btn-primary">Xem Poster nổi bật</a>
+            <a href="#hoat-dong" class="btn btn-outline-light">Khám phá Hoạt động</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">📍 Đường Hùng Vương, P. Quy Nhơn Bắc, Tỉnh Gia Lai</div>
+            <div class="hero-meta-item">⭐ 5,2K+ người theo dõi Fanpage</div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-cover-wrap">
+              <img src="images/cover.jpg" alt="Ảnh bìa Tự hào Màu áo Đoàn Thanh niên - Đoàn Trường THPT Bùi Thị Xuân Gia Lai">
+            </div>
+            <div class="hero-card-bar">
+              <div class="hero-card-profile">
+                <img src="images/logo.jpg" alt="Biểu trưng Trường THPT Bùi Thị Xuân Gia Lai">
+                <div>
+                  <strong>Đoàn Trường THPT Bùi Thị Xuân Gia Lai</strong>
+                  <span>Fanpage chính thức · Tổ chức Đoàn – Hội</span>
+                </div>
+              </div>
+              <span class="hero-pill-live">★ 5,2K Followers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHẦN 3: GIỚI THIỆU NGẮN VỀ TRƯỜNG & ĐOÀN – HỘI
+         ====================================================================== -->
+    <section id="gioi-thieu" class="section section-alt">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="section-kicker">Giới thiệu</span>
+            <h2 class="section-title">Nơi nuôi dưỡng tri thức, bản lĩnh và tinh thần xung kích tuổi trẻ</h2>
+            <p style="margin-top: 14px;">
+              <strong>Trường THPT Bùi Thị Xuân Gia Lai</strong> (tọa lạc tại phường Quy Nhơn Bắc) cùng tổ chức <strong>Đoàn Thanh niên – Hội Liên hiệp Thanh niên</strong> xây dựng môi trường học đường năng động, đoàn kết, sáng tạo và giàu nhân ái.
+            </p>
+            <p>
+              Thông qua các chương trình lễ kỷ niệm, chiến dịch tình nguyện và cuộc thi sáng tạo do các chi đoàn thực hiện, học sinh nhà trường không ngừng rèn luyện kỹ năng sống, trách nhiệm cộng đồng và lan tỏa tinh thần <em>“Tuổi trẻ khát vọng vươn xa”</em>.
+            </p>
+            <ul class="about-highlights">
+              <li>Các chiến dịch tình nguyện thường niên: <strong>Tiếp sức mùa thi</strong>, <strong>Hoa Phượng Đỏ</strong>, xây dựng trường học xanh – sạch – đẹp.</li>
+              <li>Sân chơi văn nghệ, thể thao, tuyên truyền an toàn giao thông và kỹ năng sống cho hơn 1.400 học sinh, giáo viên.</li>
+              <li>Cập nhật nhanh chóng các poster vinh danh, thông báo phong trào và khoảnh khắc đẹp trên Fanpage chính thức.</li>
+            </ul>
+            <a href="#lien-he" class="btn btn-outline-blue">Xem thông tin liên hệ →</a>
+          </div>
+
+          <div>
+            <figure class="about-photo-frame">
+              <img src="images/act-mit-tinh-70nam.jpg" alt="Sân khấu Lễ mít tinh kỷ niệm 70 năm Ngày truyền thống Hội LHTN Việt Nam tại Trường THPT Bùi Thị Xuân Gia Lai">
+              <figcaption class="about-photo-caption">
+                <strong>Không khí sân trường THPT Bùi Thị Xuân Gia Lai</strong> — Lễ Mít tinh kỷ niệm 70 năm Ngày truyền thống Hội LHTN Việt Nam (15/10/1956 – 15/10/2026).
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Hàng số liệu nổi bật -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <span class="stat-num">2026–2027</span>
+            <span class="stat-label">Năm học năng động &amp; sáng tạo</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">1.400+</span>
+            <span class="stat-label">Học sinh &amp; Giáo viên nhà trường</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">5,2K+</span>
+            <span class="stat-label">Người theo dõi Fanpage</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">3.100+</span>
+            <span class="stat-label">Hình ảnh & Poster lưu giữ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHẦN 4: KHU VỰC POSTER NỔI BẬT (CÓ PHÓNG TO TOÀN MÀN HÌNH THUẦN CSS)
+         HƯỚNG DẪN TỰ THÊM POSTER SAU NÀY:
+         1. Chép ảnh poster mới vào thư mục images/ (vd: images/poster-moi.jpg).
+         2. Nhân đôi 1 thẻ <article class="poster-card ..."> bên dưới và đổi href="#lightbox-poster-5".
+         3. Nhân đôi 1 hộp <div id="lightbox-poster-5" class="lightbox"> ngay dưới section này.
+         ====================================================================== -->
+    <section id="poster" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Bộ sưu tập Poster</span>
+            <h2 class="section-title">Poster & Ấn phẩm truyền thông nổi bật</h2>
+            <p class="section-desc">
+              Tổng hợp các poster vinh danh, ấn phẩm kỷ niệm và banner nhận diện chính thức được đăng tải trên Fanpage Đoàn Trường THPT Bùi Thị Xuân Gia Lai.
+            </p>
+          </div>
+          <div class="poster-hint">🔍 Nhấp vào ảnh poster để phóng to toàn màn hình</div>
+        </div>
+
+        <div class="poster-grid">
+          <!-- Poster 1 (Ngang nổi bật) -->
+          <article class="poster-card poster-card--wide">
+            <a href="#lightbox-poster-1" class="poster-thumb">
+              <img src="images/poster-thanh-nien-song-dep.jpg" alt="Poster chúc mừng đoàn viên Trần Quang Khải đạt danh hiệu Thanh niên sống đẹp cấp tỉnh 2026">
+              <span class="poster-zoom-pill">🔍 Phóng to</span>
+            </a>
+            <div class="poster-body">
+              <span class="poster-tag">Vinh danh cấp tỉnh</span>
+              <div class="poster-date">📅 10/10/2026 · Chi đoàn 12A14</div>
+              <h3>Chúc mừng đoàn viên Trần Quang Khải đạt danh hiệu “Thanh niên sống đẹp” cấp tỉnh năm 2026</h3>
+              <p>
+                Ấn phẩm chúc mừng gương mặt tiêu biểu của Chi đoàn 12A14 vinh dự nhận danh hiệu “Thanh niên sống đẹp” cấp tỉnh, lan tỏa tinh thần tuổi trẻ khát vọng vươn xa.
+              </p>
+              <div class="poster-footer">
+                <a href="#lightbox-poster-1" class="link-zoom">Xem poster lớn →</a>
+                <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0qwAVEqZTvhox5MBJ355or3GYHhBRfuCcUtyU5a2cYriWNK69pRg3MqHDpt6E91pKl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="link-fb">Bài gốc Fanpage ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Poster 2 (Dọc 70 năm Hội LHTN) -->
+          <article class="poster-card poster-card--tall">
+            <a href="#lightbox-poster-2" class="poster-thumb">
+              <img src="images/poster-thang10-hoi.jpg" alt="Poster Dấu ấn người cán bộ Đoàn, Hội - 70 năm Ngày truyền thống Hội LHTN Việt Nam">
+              <span class="poster-zoom-pill">🔍 Phóng to</span>
+            </a>
+            <div class="poster-body">
+              <span class="poster-tag poster-tag--blue">Kỷ niệm 70 năm Hội</span>
+              <div class="poster-date">📅 19/10/2026 · Chi đoàn 11A12</div>
+              <h3>Poster “Dấu ấn người cán bộ Đoàn, Hội” – 70 năm Hội LHTN Việt Nam</h3>
+              <p>
+                Tác phẩm nằm trong bộ hơn 25 thiệp điện tử tri ân cán bộ Đoàn – Hội do các chi đoàn thiết kế với thông điệp “Việc gì khó có thanh niên – vững bước đồng hành”.
+              </p>
+              <div class="poster-footer">
+                <a href="#lightbox-poster-2" class="link-zoom">Xem poster lớn →</a>
+                <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02LkWu7hfTXzWxukJ8XZwBQ9hRB73eQSAcsTWK6WVYYmor3nefskF8j3RF52bax7Dql&id=100095330956573" target="_blank" rel="noopener noreferrer" class="link-fb">Bài gốc Fanpage ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Poster 3 (Banner nhận diện Đoàn trường) -->
+          <article class="poster-card poster-card--half">
+            <a href="#lightbox-poster-3" class="poster-thumb">
+              <img src="images/cover.jpg" alt="Banner Tự hào Màu áo Đoàn Thanh niên">
+              <span class="poster-zoom-pill">🔍 Phóng to</span>
+            </a>
+            <div class="poster-body">
+              <span class="poster-tag poster-tag--blue">Banner nhận diện</span>
+              <div class="poster-date">📅 Ảnh bìa chính thức · Đoàn – Hội nhà trường</div>
+              <h3>Banner “Tự hào Màu áo Đoàn Thanh niên”</h3>
+              <p>
+                Hình ảnh nhận diện chính thức trên trang Fanpage Đoàn Trường THPT Bùi Thị Xuân Gia Lai, thể hiện niềm tự hào và sắc xanh thanh niên Việt Nam.
+              </p>
+              <div class="poster-footer">
+                <a href="#lightbox-poster-3" class="link-zoom">Xem poster lớn →</a>
+                <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer" class="link-fb">Trang Fanpage ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Poster 4 (Chúc mừng 20/10) -->
+          <article class="poster-card poster-card--half">
+            <a href="#lightbox-poster-4" class="poster-thumb">
+              <img src="images/poster-20-10.jpg" alt="Thiệp chúc mừng Ngày Phụ nữ Việt Nam 20/10 của Đoàn Trường THPT Bùi Thị Xuân Gia Lai">
+              <span class="poster-zoom-pill">🔍 Phóng to</span>
+            </a>
+            <div class="poster-body">
+              <span class="poster-tag">Chào mừng 20/10</span>
+              <div class="poster-date">📅 20/10/2026 · Ngày Phụ nữ Việt Nam</div>
+              <h3>Chúc mừng Ngày Phụ nữ Việt Nam 20/10</h3>
+              <p>
+                Lời tri ân và chúc mừng ấm áp gửi tới quý cô giáo, cán bộ nữ và toàn thể nữ sinh Trường THPT Bùi Thị Xuân Gia Lai nhân dịp 20/10.
+              </p>
+              <div class="poster-footer">
+                <a href="#lightbox-poster-4" class="link-zoom">Xem poster lớn →</a>
+                <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0XXk9hxnG3KvgrpJAWTKJSMKfYoz39BnyMUNyHHpaTpd51TVMPQ2kd1m1zfprXwcil&id=100095330956573" target="_blank" rel="noopener noreferrer" class="link-fb">Bài gốc Fanpage ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHẦN 5: KHU VỰC HOẠT ĐỘNG CỦA TRƯỜNG (CÓ BỘ LỌC CHỦ ĐỀ THUẦN CSS)
+         HƯỚNG DẪN TỰ THÊM HOẠT ĐỘNG SAU NÀY:
+         1. Lưu ảnh hoạt động mới vào thư mục images/.
+         2. Nhân đôi 1 thẻ <article class="activity-card" data-category="..."> bên dưới.
+         3. Đặt data-category là: "sukien", "doanhoi", hoặc "vinhdanh" để bộ lọc tự nhận.
+         ====================================================================== -->
+    <section id="hoat-dong" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Tin tức & Phong trào</span>
+            <h2 class="section-title">Các hoạt động nổi bật của nhà trường</h2>
+            <p class="section-desc">
+              Cập nhật những sự kiện, lễ kỷ niệm, hoạt động chi đoàn và gương sáng học sinh tiêu biểu được tổng hợp từ Fanpage Đoàn Trường THPT Bùi Thị Xuân Gia Lai.
+            </p>
+          </div>
+        </div>
+
+        <!-- Nút radio ẩn phục vụ lọc chủ đề 100% bằng CSS (không dùng JavaScript) -->
+        <input type="radio" name="act-filter" id="cat-all" class="filter-radio" checked>
+        <input type="radio" name="act-filter" id="cat-sukien" class="filter-radio">
+        <input type="radio" name="act-filter" id="cat-doanhoi" class="filter-radio">
+        <input type="radio" name="act-filter" id="cat-vinhdanh" class="filter-radio">
+
+        <!-- Thanh nút lọc chủ đề -->
+        <div class="filter-bar" role="group" aria-label="Lọc hoạt động theo chủ đề">
+          <label for="cat-all" class="filter-tab">Tất cả hoạt động (6)</label>
+          <label for="cat-sukien" class="filter-tab">Lễ kỷ niệm & Sự kiện (2)</label>
+          <label for="cat-doanhoi" class="filter-tab">Phong trào Đoàn – Hội (2)</label>
+          <label for="cat-vinhdanh" class="filter-tab">Vinh danh & Tri ân (2)</label>
+        </div>
+
+        <!-- Lưới các thẻ hoạt động -->
+        <div class="activity-grid">
+          <!-- Hoạt động 1 -->
+          <article class="activity-card" data-category="sukien">
+            <div class="activity-media">
+              <img src="images/act-20-10-le.jpg" alt="Lễ kỷ niệm 96 năm Ngày thành lập Hội LHPN Việt Nam tại sân trường">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge activity-badge--red">Lễ kỷ niệm</span>
+              <div class="activity-date">📅 20/10/2026 · Sân trường THPT Bùi Thị Xuân</div>
+              <h3>Lễ kỷ niệm 96 năm Ngày thành lập Hội LHPN Việt Nam (20/10/1930 – 20/10/2026)</h3>
+              <p>
+                Buổi lễ trang trọng diễn ra sáng 19/10 tại sân trường cùng nghi thức chào cờ, tiết mục tôn vinh và những bó hoa tươi thắm gửi tặng quý cô giáo.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Bài viết chia sẻ hơn 16 hình ảnh ghi lại không khí hân hoan của tập thể cán bộ, giáo viên và học sinh toàn trường trong tà áo dài trắng tinh khôi.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02H6sDohM8WpNynsaBRWwmKdbo8kQ72zxugjLi8pcGT3wz88iqhUo39d2FuExJpJzzl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Hoạt động 2 -->
+          <article class="activity-card" data-category="vinhdanh">
+            <div class="activity-media">
+              <img src="images/poster-20-10.jpg" alt="Đoàn Trường THPT Bùi Thị Xuân Gia Lai chúc mừng Ngày Phụ nữ Việt Nam 20/10">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge activity-badge--gold">Tri ân 20/10</span>
+              <div class="activity-date">📅 20/10/2026 · Chuyên mục 20/10</div>
+              <h3>Đoàn Trường THPT Bùi Thị Xuân Gia Lai chúc mừng Ngày Phụ nữ Việt Nam 20/10</h3>
+              <p>
+                Bộ ảnh 15 khoảnh khắc rạng rỡ của các bạn nữ sinh trên sân trường kèm lời chúc sức khỏe, hạnh phúc gửi tới toàn thể cô giáo và nữ sinh.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Hoạt động truyền thông ý nghĩa nhằm tôn vinh vẻ đẹp dịu dàng, tự tin và những đóng góp của nữ cán bộ, giáo viên và học sinh nhà trường.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0XXk9hxnG3KvgrpJAWTKJSMKfYoz39BnyMUNyHHpaTpd51TVMPQ2kd1m1zfprXwcil&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Hoạt động 3 -->
+          <article class="activity-card" data-category="doanhoi">
+            <div class="activity-media activity-media--contain">
+              <img src="images/poster-thang10-hoi.jpg" alt="Chuỗi hoạt động Tháng 10 - Tháng của Hội ta">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge">Phong trào Đoàn – Hội</span>
+              <div class="activity-date">📅 19/10/2026 · Kỷ niệm 70 năm Hội LHTN</div>
+              <h3>Chuỗi hoạt động “Tháng 10 – Tháng của Hội ta” & Bộ thiệp tri ân cán bộ Đoàn, Hội</h3>
+              <p>
+                Tuổi trẻ nhà trường đồng loạt ra quân giữ gìn trường lớp xanh – sạch – đẹp, tuyên truyền an toàn giao thông và sáng tạo thiệp điện tử tri ân.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Quy tụ hơn 25 poster/infographic thiết kế công phu do các chi đoàn thực hiện với chủ đề “Dấu ấn người cán bộ Đoàn, Hội” và “Thủ lĩnh trẻ 4.0”.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02LkWu7hfTXzWxukJ8XZwBQ9hRB73eQSAcsTWK6WVYYmor3nefskF8j3RF52bax7Dql&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Hoạt động 4 -->
+          <article class="activity-card" data-category="sukien">
+            <div class="activity-media">
+              <img src="images/act-mit-tinh-70nam.jpg" alt="Lễ Mít tinh kỷ niệm 70 năm Ngày truyền thống Hội LHTN Việt Nam">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge activity-badge--red">Sự kiện trọng điểm</span>
+              <div class="activity-date">📅 14/10/2026 · Lễ Mít tinh toàn trường</div>
+              <h3>Lễ Mít tinh kỷ niệm 70 năm Ngày truyền thống Hội LHTN Việt Nam (15/10/1956 – 15/10/2026)</h3>
+              <p>
+                Chương trình mít tinh sôi nổi ôn lại truyền thống 70 năm của Hội, đồng thời khen thưởng các gương mặt xuất sắc trong chiến dịch tình nguyện năm 2026.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Tại buổi lễ ngày 12/10, nhà trường và Đoàn – Hội đã trao giấy khen cho các đoàn viên tích cực trong chiến dịch “Tiếp sức mùa thi” và “Hoa Phượng Đỏ” 2026.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0JpuPvZarLGpvhTwNizW5gF3PPL3fGqhFC6hsFTJ8UpK9TMU1c6iNF7qkri6wQkFQl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Hoạt động 5 -->
+          <article class="activity-card" data-category="vinhdanh">
+            <div class="activity-media">
+              <img src="images/poster-thanh-nien-song-dep.jpg" alt="Vinh danh đoàn viên Trần Quang Khải đạt danh hiệu Thanh niên sống đẹp cấp tỉnh">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge activity-badge--gold">Vinh danh</span>
+              <div class="activity-date">📅 10/10/2026 · Gương sáng học sinh</div>
+              <h3>Đoàn viên Trần Quang Khải (Chi đoàn 12A14) đạt danh hiệu “Thanh niên sống đẹp” cấp tỉnh</h3>
+              <p>
+                Niềm tự hào lớn của Trường THPT Bùi Thị Xuân Gia Lai khi đoàn viên Chi đoàn 12A14 xuất sắc được tuyên dương danh hiệu cấp tỉnh năm 2026.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Thành tích góp phần truyền cảm hứng sống tích cực, học tập chăm chỉ và tích cực đóng góp cho các phong trào cộng đồng trong toàn thể học sinh.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0qwAVEqZTvhox5MBJ355or3GYHhBRfuCcUtyU5a2cYriWNK69pRg3MqHDpt6E91pKl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Hoạt động 6 -->
+          <article class="activity-card" data-category="doanhoi">
+            <div class="activity-media">
+              <img src="images/act-dai-hoi-chi-doan.jpg" alt="Các Chi đoàn tổ chức Đại hội Chi đoàn năm học 2026 - 2027">
+            </div>
+            <div class="activity-body">
+              <span class="activity-badge">Công tác Chi đoàn</span>
+              <div class="activity-date">📅 24/09/2026 · Khối các Chi đoàn</div>
+              <h3>Các Chi đoàn tổ chức Đại hội Chi đoàn nhiệm kỳ năm học 2026 – 2027</h3>
+              <p>
+                Toàn thể các chi đoàn đồng loạt tổ chức Đại hội nghiêm túc, đánh giá kết quả công tác Đoàn và bầu ra Ban Chấp hành Chi đoàn nhiệm kỳ mới.
+              </p>
+              <details class="activity-more">
+                <summary>Xem nhanh điểm nổi bật</summary>
+                <p>Không khí dân chủ, trách nhiệm trong từng lớp học cùng sự tham gia đầy đủ của các bạn đoàn viên trong màu áo xanh thanh niên tình nguyện.</p>
+              </details>
+              <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0qtsVdpMJGfRXwCUPfjkQHETo5ddETtbrEYumWk6RsgfheacfVGLAVNKBeXzUwz7gl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="activity-link">
+                <span>Xem bài gốc trên Fanpage</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="activities-cta">
+          <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+            Xem thêm tất cả bài viết &amp; 3.100+ ảnh trên Fanpage ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHẦN 6: THÔNG TIN LIÊN HỆ & BẢN ĐỒ GOOGLE MAPS
+         ====================================================================== -->
+    <section id="lien-he" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Kết nối với nhà trường</span>
+            <h2 class="section-title">Thông tin liên hệ chính thức</h2>
+            <p class="section-desc">
+              Theo dõi Fanpage để nhận thông báo sự kiện sớm nhất hoặc liên hệ trực tiếp với Ban Chấp hành Đoàn – Hội Trường THPT Bùi Thị Xuân Gia Lai.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Thẻ thông tin liên hệ -->
+          <div class="contact-card">
+            <div class="contact-school-head">
+              <img src="images/logo.jpg" alt="Logo Trường THPT Bùi Thị Xuân Gia Lai">
+              <div>
+                <h3>Trường THPT Bùi Thị Xuân Gia Lai</h3>
+                <p>Tổ chức Đoàn Thanh niên – Hội LHTN Việt Nam · Tỉnh Gia Lai</p>
+              </div>
+            </div>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📘</span>
+                <div>
+                  <strong>Fanpage Facebook chính thức</strong>
+                  <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer">
+                    Đoàn Trường THPT Bùi Thị Xuân Gia Lai (5,2K người theo dõi) ↗
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Địa chỉ</strong>
+                  <span>Đường Hùng Vương, Phường Quy Nhơn Bắc, Tỉnh Gia Lai, Việt Nam</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>Email liên hệ</strong>
+                  <a href="mailto:doantruongbuithixuanqn@gmail.com">doantruongbuithixuanqn@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">🕒</span>
+                <div>
+                  <strong>Thời gian hoạt động</strong>
+                  <span>Thứ 2 – Thứ 7 (Giờ hành chính &amp; theo lịch sinh hoạt Đoàn – Hội)</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-actions">
+              <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+                Truy cập Fanpage Facebook ↗
+              </a>
+              <a href="mailto:doantruongbuithixuanqn@gmail.com" class="btn btn-outline-blue">
+                Gửi Email liên hệ
+              </a>
+            </div>
+          </div>
+
+          <!-- Bản đồ Google Maps nhúng (<iframe>) -->
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              title="Bản đồ khu vực Trường THPT Bùi Thị Xuân Gia Lai - Phường Quy Nhơn Bắc"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng+THPT+B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n,+Quy+Nh%C6%A1n&t=&z=15&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <div class="map-footer">
+              <span>📍 Trường THPT Bùi Thị Xuân Gia Lai · Phường Quy Nhơn Bắc</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng+THPT+B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n+Quy+Nh%C6%A1n" target="_blank" rel="noopener noreferrer">
+                Mở chỉ đường Google Maps ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       PHẦN 7: CÁC HỘP PHÓNG TO POSTER TOÀN MÀN HÌNH (THUẦN CSS :target)
+       ======================================================================== -->
+  <div id="lightbox-poster-1" class="lightbox" role="dialog" aria-label="Phóng to Poster Thanh niên sống đẹp">
+    <a href="#poster" class="lightbox-backdrop" aria-label="Đóng cửa sổ phóng to"></a>
+    <div class="lightbox-dialog">
+      <a href="#poster" class="lightbox-close" aria-label="Đóng">✕</a>
+      <div class="lightbox-media">
+        <img src="images/poster-thanh-nien-song-dep.jpg" alt="Poster chúc mừng đoàn viên Trần Quang Khải đạt danh hiệu Thanh niên sống đẹp cấp tỉnh 2026">
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h4>Poster Vinh danh “Thanh niên sống đẹp” cấp tỉnh 2026</h4>
+          <p>Đoàn viên Trần Quang Khải – Chi đoàn 12A14 · Đăng ngày 10/10/2026</p>
+        </div>
+        <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0qwAVEqZTvhox5MBJ355or3GYHhBRfuCcUtyU5a2cYriWNK69pRg3MqHDpt6E91pKl&id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+          Xem bài gốc trên Fanpage ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox-poster-2" class="lightbox" role="dialog" aria-label="Phóng to Poster Dấu ấn người cán bộ Đoàn Hội">
+    <a href="#poster" class="lightbox-backdrop" aria-label="Đóng cửa sổ phóng to"></a>
+    <div class="lightbox-dialog">
+      <a href="#poster" class="lightbox-close" aria-label="Đóng">✕</a>
+      <div class="lightbox-media">
+        <img src="images/poster-thang10-hoi.jpg" alt="Poster Dấu ấn người cán bộ Đoàn, Hội - 70 năm Ngày truyền thống Hội LHTN Việt Nam">
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h4>Poster “Dấu ấn người cán bộ Đoàn, Hội” – 70 năm Hội LHTN Việt Nam</h4>
+          <p>Chi đoàn 11A12 · Chuỗi hoạt động Tháng 10 – Tháng của Hội ta · 19/10/2026</p>
+        </div>
+        <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02LkWu7hfTXzWxukJ8XZwBQ9hRB73eQSAcsTWK6WVYYmor3nefskF8j3RF52bax7Dql&id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+          Xem bài gốc trên Fanpage ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox-poster-3" class="lightbox" role="dialog" aria-label="Phóng to Banner Tự hào Màu áo Đoàn Thanh niên">
+    <a href="#poster" class="lightbox-backdrop" aria-label="Đóng cửa sổ phóng to"></a>
+    <div class="lightbox-dialog">
+      <a href="#poster" class="lightbox-close" aria-label="Đóng">✕</a>
+      <div class="lightbox-media">
+        <img src="images/cover.jpg" alt="Banner Tự hào Màu áo Đoàn Thanh niên">
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h4>Banner “Tự hào Màu áo Đoàn Thanh niên”</h4>
+          <p>Ảnh bìa nhận diện chính thức của Fanpage Đoàn Trường THPT Bùi Thị Xuân Gia Lai</p>
+        </div>
+        <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+          Mở Fanpage trường ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox-poster-4" class="lightbox" role="dialog" aria-label="Phóng to Thiệp Chúc mừng Ngày Phụ nữ Việt Nam 20/10">
+    <a href="#poster" class="lightbox-backdrop" aria-label="Đóng cửa sổ phóng to"></a>
+    <div class="lightbox-dialog">
+      <a href="#poster" class="lightbox-close" aria-label="Đóng">✕</a>
+      <div class="lightbox-media">
+        <img src="images/poster-20-10.jpg" alt="Thiệp chúc mừng Ngày Phụ nữ Việt Nam 20/10">
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h4>Chúc mừng Ngày Phụ nữ Việt Nam 20/10</h4>
+          <p>Đoàn Trường THPT Bùi Thị Xuân Gia Lai · Đăng ngày 20/10/2026</p>
+        </div>
+        <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid0XXk9hxnG3KvgrpJAWTKJSMKfYoz39BnyMUNyHHpaTpd51TVMPQ2kd1m1zfprXwcil&id=100095330956573" target="_blank" rel="noopener noreferrer" class="btn btn-blue">
+          Xem bài gốc trên Fanpage ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       PHẦN 8: CHÂN TRANG (FOOTER) & NÚT LÊN ĐẦU TRANG
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="Logo Trường THPT Bùi Thị Xuân Gia Lai">
+          <div>
+            <strong>Trường THPT Bùi Thị Xuân Gia Lai</strong>
+            <span>Đoàn Thanh niên – Hội Liên hiệp Thanh niên Việt Nam</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#trang-chu">Trang chủ</a>
+          <a href="#gioi-thieu">Giới thiệu</a>
+          <a href="#poster">Poster</a>
+          <a href="#hoat-dong">Hoạt động</a>
+          <a href="#lien-he">Liên hệ</a>
+          <a href="https://www.facebook.com/profile.php?id=100095330956573" target="_blank" rel="noopener noreferrer">Fanpage ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Trường THPT Bùi Thị Xuân Gia Lai. Nội dung tổng hợp từ Fanpage chính thức của trường.</span>
+        <span>Xây dựng bằng 100% HTML &amp; CSS thuần · Không dùng JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Nút quay lại đầu trang -->
+  <a href="#trang-chu" class="back-to-top" aria-label="Quay lại đầu trang" title="Lên đầu trang">↑</a>
+
+</body>
+</html>
